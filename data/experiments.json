@@ -1,0 +1,78 @@
+[
+  {
+    "id": "E01",
+    "name": "RFT / Instruct Pass@K",
+    "question_ids": [
+      "Q5"
+    ],
+    "status": "paused",
+    "conclusion": "与重加权一致，但证据不足"
+  },
+  {
+    "id": "E02",
+    "name": "SAE 加载、评估与特征干预",
+    "question_ids": [
+      "Q3",
+      "Q4"
+    ],
+    "status": "preliminary_done",
+    "conclusion": "工具链跑通；单例干预不能泛化"
+  },
+  {
+    "id": "E03",
+    "name": "Matryoshka SAE toy",
+    "question_ids": [
+      "Q3"
+    ],
+    "status": "not_reproduced",
+    "conclusion": "seed 方差大于方法效应"
+  },
+  {
+    "id": "E04",
+    "name": "20 神经元猜测与消融",
+    "question_ids": [
+      "Q3"
+    ],
+    "status": "done",
+    "conclusion": "可读模式不等于单神经元因果杠杆"
+  },
+  {
+    "id": "E05",
+    "name": "latent-repair 两跳组合",
+    "question_ids": [
+      "Q1",
+      "Q2",
+      "Q4"
+    ],
+    "status": "candidate_evidence",
+    "conclusion": "steering+loop 有交互效应；内部感知和机制解释仍弱"
+  },
+  {
+    "id": "E06",
+    "name": "历史选择与状态更新",
+    "question_ids": [
+      "Q6"
+    ],
+    "status": "paused",
+    "conclusion": "更新失败存在，历史选择惯性未证实"
+  },
+  {
+    "id": "E07",
+    "name": "价格竞争下硬约束选择",
+    "question_ids": [
+      "Q1",
+      "Q6"
+    ],
+    "status": "framing_eliminated",
+    "conclusion": "主任务有信号，跨任务不稳定"
+  },
+  {
+    "id": "E08",
+    "name": "旅行路线收益与位置",
+    "question_ids": [
+      "Q6"
+    ],
+    "status": "done",
+    "conclusion": "收益效应不成立，位置效应待验证"
+  }
+]

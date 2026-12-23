@@ -1,0 +1,38 @@
+[
+  {
+    "id": "Q1",
+    "title": "内部信息为什么可读却不可用？",
+    "status": "candidate",
+    "next_step": "寻找参数绑定等新对象，或设计选择性耦合修复"
+  },
+  {
+    "id": "Q2",
+    "title": "混合架构如何构造查询、完成检索？重复计算为何有益或有害？",
+    "status": "candidate_01",
+    "next_step": "固定变量并拆分 linear/full/MLP 重复计算"
+  },
+  {
+    "id": "Q3",
+    "title": "SAE、神经元与电路，哪个表示基底更可信？",
+    "status": "candidate",
+    "next_step": "先绑定真实失败现象，再比较基底"
+  },
+  {
+    "id": "Q4",
+    "title": "干预为什么有效、失效或误导？",
+    "status": "cross_cutting",
+    "next_step": "所有机制结论增加正反干预、真实替换和对照"
+  },
+  {
+    "id": "Q5",
+    "title": "RLVR 与蒸馏改变的是同一类能力吗？",
+    "status": "paused",
+    "next_step": "文献与严格对照条件成熟后再评估恢复"
+  },
+  {
+    "id": "Q6",
+    "title": "Agent 为什么不使用已有约束或状态？",
+    "status": "behavior_candidate",
+    "next_step": "不重复 benchmark，转机制、边界条件或更好修复"
+  }
+]

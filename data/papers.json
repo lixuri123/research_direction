@@ -1,0 +1,392 @@
+[
+  {
+    "id": "P01",
+    "title": "Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use",
+    "venue": "NeurIPS 2026 (arXiv camera-ready label)",
+    "question_id": "Q1",
+    "relation": "supports",
+    "finding": "认知与行动信号可读但在读出位置近乎正交",
+    "url": "https://arxiv.org/abs/2605.14038",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P02",
+    "title": "LLM Agents Already Know When to Call Tools - Even Without Reasoning",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q1",
+    "relation": "limits",
+    "finding": "探针加预填充提醒已占位",
+    "url": "https://neurips.cc/virtual/2026/loc/sydney/poster/148531",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P03",
+    "title": "Patches of Nonlinearity: Instruction Vectors in Large Language Models",
+    "venue": "ACL 2026 Long",
+    "question_id": "Q1",
+    "relation": "supports",
+    "finding": "指令向量像后期电路选择器",
+    "url": "https://aclanthology.org/2026.acl-long.559/",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P04",
+    "title": "How Do Agentic LLMs Decide to Call Tools? A Tool-Call Vector Shaped by Suppression",
+    "venue": "NeurIPS 2026 (arXiv main-poster label)",
+    "question_id": "Q1",
+    "relation": "supports",
+    "finding": "工具调用向量可因果翻转行动",
+    "url": "https://arxiv.org/abs/2610.09624",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P05",
+    "title": "Beyond the Black Box: Interpretability of Agentic AI Tool Use",
+    "venue": "arXiv preprint",
+    "question_id": "Q1",
+    "relation": "supports",
+    "finding": "SAE 特征可定位工具需求与风险",
+    "url": "https://arxiv.org/abs/2605.06890",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P06",
+    "title": "Internal-State Probes Read the Situation, Not the Action",
+    "venue": "ICML 2026 Workshop",
+    "question_id": "Q1",
+    "relation": "limits",
+    "finding": "探针易读场景、难预测未来行动",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P07",
+    "title": "What Attention Recalls and Recurrence Controls in Hybrid Language Models",
+    "venue": "Findings of EMNLP 2026",
+    "question_id": "Q2",
+    "relation": "supports",
+    "finding": "精确检索与语言控制通道分离",
+    "url": "https://aclanthology.org/2026.findings-emnlp.2061/",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P08",
+    "title": "The Key Handoff: Retrieval in Hybrid Language Models",
+    "venue": "arXiv preprint",
+    "question_id": "Q2",
+    "relation": "supports",
+    "finding": "循环层携带 bridge key，注意力完成检索",
+    "url": "https://arxiv.org/abs/2609.32942",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P09",
+    "title": "Who Asks, Who Answers: Linear Attention Builds the Query in Hybrid Language Models",
+    "venue": "arXiv preprint",
+    "question_id": "Q2",
+    "relation": "supports",
+    "finding": "线性注意力构造 softmax attention 查询",
+    "url": "https://arxiv.org/abs/2611.01909",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P10",
+    "title": "How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory",
+    "venue": "arXiv preprint",
+    "question_id": "Q2",
+    "relation": "limits",
+    "finding": "信号可解码但对输出影响显著变弱",
+    "url": "https://arxiv.org/abs/2612.28608",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P11",
+    "title": "Attention Spoils Recurrence: Reversing Memory Roles in Hybrid Language Models",
+    "venue": "arXiv preprint",
+    "question_id": "Q2",
+    "relation": "limits",
+    "finding": "训练可改变循环记忆检索能力",
+    "url": "https://arxiv.org/abs/2612.21548",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P12",
+    "title": "Depth Without Composition",
+    "venue": "arXiv preprint",
+    "question_id": "Q2",
+    "relation": "supports",
+    "finding": "两跳组合失败相邻证据",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P13",
+    "title": "All Circuits Lead to Rome",
+    "venue": "ICML 2026",
+    "question_id": "Q3",
+    "relation": "limits",
+    "finding": "重审电路发现的功能各向异性",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P14",
+    "title": "Query Circuits",
+    "venue": "ICML 2026",
+    "question_id": "Q3",
+    "relation": "supports",
+    "finding": "用电路解释 prompt 回答",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P15",
+    "title": "Certified Circuits",
+    "venue": "ICML 2026",
+    "question_id": "Q3",
+    "relation": "supports",
+    "finding": "电路稳定性保证",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P16",
+    "title": "Formal Mechanistic Interpretability",
+    "venue": "ICLR 2026",
+    "question_id": "Q3",
+    "relation": "supports",
+    "finding": "自动电路发现与形式保证",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P17",
+    "title": "Many Circuits, One Mechanism",
+    "venue": "TMLR 2026",
+    "question_id": "Q3",
+    "relation": "limits",
+    "finding": "同一机制可对应多条电路",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P18",
+    "title": "Barez et al. Mechanistic Interpretability Survey",
+    "venue": "arXiv preprint",
+    "question_id": "Q3",
+    "relation": "leads_to",
+    "finding": "机制可解释性系统地图",
+    "url": "https://arxiv.org/abs/2611.08438",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P19",
+    "title": "Matryoshka SAE / Feature Absorption",
+    "venue": "background; venue to verify",
+    "question_id": "Q3",
+    "relation": "supports",
+    "finding": "特征吸收可被缓解但 toy 未复现",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P20",
+    "title": "Parasite Features: Causal Abstraction Through Spurious Pathways",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q4",
+    "relation": "limits",
+    "finding": "DAS 可拼出非正常使用方向",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P21",
+    "title": "The Curse of Multiple Mediators",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q4",
+    "relation": "limits",
+    "finding": "activation patching 有隐藏交互",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P22",
+    "title": "Fine-Grained Analysis of Shared Syntactic Mechanisms",
+    "venue": "ACL 2026 Long",
+    "question_id": "Q4",
+    "relation": "supports",
+    "finding": "细粒度共享句法机制",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P23",
+    "title": "The Cylindrical Representation Hypothesis for Language Model Steering",
+    "venue": "ICML 2026",
+    "question_id": "Q4",
+    "relation": "supports",
+    "finding": "steering 表征几何",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P24",
+    "title": "Steer Like the LLM",
+    "venue": "ICML 2026",
+    "question_id": "Q4",
+    "relation": "supports",
+    "finding": "activation steering 模仿 prompting",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P25",
+    "title": "Persona Vectors",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q4",
+    "relation": "supports",
+    "finding": "监控和控制性格特征",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P26",
+    "title": "Geometric Decomposition of Prompt Steering",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q4",
+    "relation": "supports",
+    "finding": "prompt steering 几何分解",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P27",
+    "title": "Base Models Know How to Reason, Thinking Models Learn When",
+    "venue": "ICML 2026",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "RL 与 SFT 蒸馏的 hybrid 恢复比例不同",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P28",
+    "title": "DeepSearch",
+    "venue": "ICLR 2026",
+    "question_id": "Q5",
+    "relation": "limits",
+    "finding": "训练内 MCTS 不直接证明边界扩张",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P29",
+    "title": "What Does an LLM Learn from Reinforcement Learning? Fixed-SAE Track",
+    "venue": "arXiv preprint",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "RL 内部漂移小且偏晚层",
+    "url": "https://arxiv.org/abs/2609.15064",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P30",
+    "title": "Failure-Prefix Conditioning",
+    "venue": "arXiv preprint",
+    "question_id": "Q5",
+    "relation": "leads_to",
+    "finding": "失败前缀训练错误状态恢复",
+    "url": "https://arxiv.org/abs/2601.20829",
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P31",
+    "title": "Navigating by Old Maps",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q5",
+    "relation": "limits",
+    "finding": "后训练后静态机制定位可能失效",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P32",
+    "title": "Transcoder Adapters for Reasoning-Model Diffing",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "比较 reasoning model 内部差异",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P33",
+    "title": "Mechanistic Data Attribution",
+    "venue": "ICML 2026",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "追踪可解释单元训练来源",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P34",
+    "title": "Evolution of Concepts in Language Model Pre-Training",
+    "venue": "ICLR 2026",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "预训练概念形成",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P35",
+    "title": "How Do Transformers Learn to Associate Tokens",
+    "venue": "ICLR 2026",
+    "question_id": "Q5",
+    "relation": "supports",
+    "finding": "梯度主导项解释 token association",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P36",
+    "title": "When LLMs Forget What They Believe: State Integrity Collapse",
+    "venue": "EMNLP 2026",
+    "question_id": "Q6",
+    "relation": "supports",
+    "finding": "能复述约束却不执行",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P37",
+    "title": "House Rules",
+    "venue": "NeurIPS 2026",
+    "question_id": "Q6",
+    "relation": "supports",
+    "finding": "动态硬约束 benchmark 与 shield",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P38",
+    "title": "Governance Decay",
+    "venue": "arXiv preprint",
+    "question_id": "Q6",
+    "relation": "supports",
+    "finding": "上下文压缩删除约束导致违规",
+    "url": null,
+    "exposure": "read_discussed_or_known"
+  },
+  {
+    "id": "P39",
+    "title": "ODCV-Bench",
+    "venue": "arXiv preprint",
+    "question_id": "Q6",
+    "relation": "supports",
+    "finding": "KPI 压力下约束违规 benchmark",
+    "url": "https://arxiv.org/abs/2512.20798",
+    "exposure": "read_discussed_or_known"
+  }
+]
